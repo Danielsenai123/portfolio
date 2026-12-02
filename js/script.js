@@ -104,6 +104,25 @@ async function logout() {
     navegarPara("login.html");
 }
 
+// Nome para a saudação: usa o nome do cadastro; se não houver, deriva do e-mail.
+const NOMES_CONHECIDOS = {
+    "danielleal3451@gmail.com": "Daniel Leal"
+};
+
+function nomeDoUsuario(user) {
+    const email = (user.email || "").toLowerCase();
+    if (NOMES_CONHECIDOS[email]) return NOMES_CONHECIDOS[email];
+
+    const meta = user.user_metadata || {};
+    const cadastro = (meta.nome || meta.full_name || "").trim();
+    if (cadastro) return cadastro;
+
+    const nome = email.split("@")[0].replace(/[0-9]+/g, " ").replace(/[._-]+/g, " ").trim();
+    return nome
+        ? nome.split(/\s+/).slice(0, 2).map(p => p.charAt(0).toUpperCase() + p.slice(1)).join(" ")
+        : email;
+}
+
 // ==========================================
 // 5. VERIFICAÇÃO DE ACESSO AO INDEX
 // ==========================================
@@ -131,7 +150,7 @@ async function verificarAcesso() {
     // Se estiver logado, mostra o email no topo
     const nomeUsuario = document.getElementById("usuario-logado");
     if (nomeUsuario && data.session.user) {
-        nomeUsuario.textContent = `Olá, ${data.session.user.email}!`;
+        nomeUsuario.textContent = `Olá, ${nomeDoUsuario(data.session.user)}!`;
     }
 }
 

@@ -1,110 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus Projetos - Daniel Leal</title>
-    
-    <!-- Link corrigido do CSS -->
-    <link rel="stylesheet" href="./css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<title>Meus Projetos - Daniel Leal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./css/style.css">
 </head>
-<body>
-
-    <header>
-        <button class="logout-btn" onclick="logout()">Sair</button>
-
-<nav>
-    <ul>
-        <li><a href="./index.html">Sobre mim</a></li>
-        <li><a href="./project.html">Projetos</a></li>
-        <li><a href="./contact.html">Contatos</a></li>
-        <li><a href="./areas.html">Áreas do Conhecimento</a></li>
-        <li><a href="./perfil.html">Meu Perfil</a></li>
-    </ul>
-</nav>
-    </header>
-
-    <main>
-        <h1>Meus Projetos</h1>
-
-
-<div class="projeto-item">
-    <h3>01. Gestão e Administração de Empresas</h3>
-    <p>
-        Desenvolver conhecimentos na área de administração,
-        aprendendo a gerenciar empresas, organizar equipes,
-        melhorar processos e tomar decisões estratégicas.
-        Pretendo adquirir experiência nesse setor e futuramente
-        aplicar esses conhecimentos na gestão de meus próprios
-        negócios, buscando bons resultados e crescimento.
-    </p>
-</div>
-
-
-<div class="projeto-item">
-    <h3>02. Empreendedorismo e Negócios</h3>
-    <p>
-        Desenvolver ideias de negócio e buscar oportunidades no mercado,
-        com o objetivo de futuramente construir minha própria empresa.
-        Pretendo adquirir conhecimentos em administração, gestão,
-        planejamento e empreendedorismo para transformar ideias em
-        projetos reais.
-    </p>
-</div>
-
-<div class="projeto-item">
-    <h3>03. Tecnologia e Inteligência Artificial</h3>
-    <p>
-        Continuar desenvolvendo meus conhecimentos em programação,
-        criação de sites e sistemas, além de explorar as possibilidades
-        da Inteligência Artificial. Pretendo utilizar a tecnologia para
-        desenvolver soluções digitais, facilitar processos e criar
-        projetos inovadores.
-    </p>
-</div>
-
-        <div class="projeto-item">
-            <h3>04. Projeto de Vida e Planejamento de Carreira</h3>
-            <p>Este projeto consiste no mapeamento da minha trajetória profissional, utilizando ferramentas de administração para garantir um crescimento constante e estruturado.</p>
-        
-            <div class="ppe-box" style="margin-top: 20px; text-align: left;">
-                <h4 style="color: #60a5fa; margin-bottom: 8px;">Curto Prazo (Até 1 ano)</h4>
-                <p>Foco total na base técnica. Meus objetivos incluem a conclusão de cursos de capacitação em <strong>Gestão de Processos</strong> e o domínio completo do <strong>Pacote Office</strong>, com ênfase em Excel para criação de planilhas automatizadas. Além disso, pretendo desenvolver soft skills como comunicação assertiva e organização de tempo.</p>
-            </div>
-        
-            <div class="ppe-box" style="margin-top: 15px; text-align: left;">
-                <h4 style="color: #60a5fa; margin-bottom: 8px;">Médio Prazo (2 a 4 anos)</h4>
-                <p>Transição para o mercado e ensino superior. O plano é iniciar a graduação em <strong>Administração de Empresas</strong> e ingressar em um estágio ou cargo assistencial em uma empresa de médio/grande porte. O objetivo aqui é entender a rotina corporativa, aplicar teorias administrativas e aprender sobre gestão financeira na prática.</p>
-            </div>
-        
-            <div class="ppe-box" style="margin-top: 15px; text-align: left;">
-                <h4 style="color: #60a5fa; margin-bottom: 8px;">Longo Prazo (5 anos ou mais)</h4>
-                <p>Consolidação profissional e liderança. Minha meta é atingir um cargo de <strong>Gestão ou Coordenação</strong>, onde eu possa tomar decisões estratégicas, liderar equipes e implementar melhorias de processos que impactem positivamente os resultados da organização. Busco ser uma referência em ética e eficiência administrativa.</p>
-            </div>
-        </div>
-
-<div class="projeto-item">
-    <h3>05. Desenvolvimento Pessoal e Profissional</h3>
-    <p>
-        Investir continuamente no meu crescimento pessoal e profissional,
-        buscando novos cursos, qualificações e experiências. Quero
-        aprimorar minhas habilidades, desenvolver novos conhecimentos
-        e estar preparado para aproveitar oportunidades no mercado
-        de trabalho.
-    </p>
-</div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="copyright">
-            <p>&copy; <span id="ano-atual"></span> Dan L. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-
-    <!-- Supabase SDK e Scripts Unificados -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="./js/supabase.js"></script>
-    <script src="./js/script.js"></script>
+<body class="ghost-moto">
+<header class="site-header"><nav class="nav" aria-label="Principal"><a class="brand" href="index.html" aria-label="Daniel Leal — início"><span class="m-stripe" aria-hidden="true"><i></i><i></i><i></i></span>DL</a><ul class="nav-links"><li><a href="index.html">Sobre mim</a></li><li><a href="project.html" aria-current="page">Projetos</a></li><li><a href="contact.html">Contatos</a></li><li><a href="areas.html">Áreas</a></li><li><a href="curriculo.html">Currículo</a></li><li><a href="encerramento.html">Encerramento</a></li><li><a href="perfil.html">Meu Perfil</a></li></ul><button class="logout-btn" type="button" onclick="logout()">Sair</button><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span></button></nav></header>
+<main><div class="page-title"><h1>Meus Projetos</h1></div><div class="projeto-item"><h3>01. Gestão e Administração de Empresas</h3><p>Desenvolver conhecimentos na área de administração, aprendendo a gerenciar empresas, organizar equipes, melhorar processos e tomar decisões estratégicas. Pretendo adquirir experiência nesse setor e futuramente aplicar esses conhecimentos na gestão de meus próprios negócios, buscando bons resultados e crescimento.</p></div><div class="projeto-item"><h3>02. Empreendedorismo e Negócios</h3><p>Desenvolver ideias de negócio e buscar oportunidades no mercado, com o objetivo de futuramente construir minha própria empresa. Pretendo adquirir conhecimentos em administração, gestão, planejamento e empreendedorismo para transformar ideias em projetos reais.</p></div><div class="projeto-item"><h3>03. Tecnologia e Inteligência Artificial</h3><p>Continuar desenvolvendo meus conhecimentos em programação, criação de sites e sistemas, além de explorar as possibilidades da Inteligência Artificial. Pretendo utilizar a tecnologia para desenvolver soluções digitais, facilitar processos e criar projetos inovadores.</p></div><section class="vida"><h3>04. Projeto de Vida e Planejamento de Carreira</h3>
+<p>Mapeamento da minha trajetória profissional, usando ferramentas de administração para garantir um crescimento constante e estruturado.</p>
+<div class="trilha">
+<div class="passo"><h4>Onde estou</h4><p>Estudo no SESI e no SENAI, com foco em Informática para Internet. Estou construindo minha base em programação (HTML, CSS, JavaScript e banco de dados), explorando Inteligência Artificial e aprendendo sobre administração e empreendedorismo. Já evoluí bastante, mas sei que ainda tenho muito a aprender.</p></div>
+<div class="passo"><h4>Onde quero chegar</h4><p>Quero cursar Administração de Empresas, chegar a um cargo de Gestão ou Coordenação e abrir meu próprio negócio, unindo tecnologia, administração e empreendedorismo. Também quero conquistar minha independência e proporcionar uma vida melhor a quem faz parte da minha trajetória.</p></div>
+<div class="passo"><h4>Como chegarei lá</h4><p>Seguindo meu plano de estudos toda semana e avançando em três etapas:</p>
+<dl><dt>Até 1 ano</dt><dd>Gestão de Processos, Pacote Office com ênfase em Excel, comunicação e organização do tempo.</dd>
+<dt>2 a 4 anos</dt><dd>Graduação em Administração e estágio em empresa de médio ou grande porte.</dd>
+<dt>5 anos ou mais</dt><dd>Cargo de Gestão ou Coordenação, liderando equipes e melhorando processos.</dd></dl></div>
+</div></section><div class="projeto-item"><h3>05. Desenvolvimento Pessoal e Profissional</h3><p>Investir continuamente no meu crescimento pessoal e profissional, buscando novos cursos, qualificações e experiências. Quero aprimorar minhas habilidades, desenvolver novos conhecimentos e estar preparado para aproveitar oportunidades no mercado de trabalho.</p></div></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Youtube</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></div><div class="copyright"><p>Orientadores: Cleiton Jérico, Regiane Leal · &copy; <span id="ano-atual"></span> Dan L. Todos os direitos reservados.</p></div></div></footer>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="./js/supabase.js"></script>
+<script defer src="./js/script.js"></script>
+<script defer src="./js/site.js"></script>
 </body>
 </html>

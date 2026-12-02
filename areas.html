@@ -1,110 +1,72 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/style.css">
-    <title>Áreas do Conhecimento - Daniel</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<title>Áreas do Conhecimento - Daniel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./css/style.css">
 </head>
-<body>
-    <header>
-        <button class="logout-btn" onclick="logout()">Sair</button>
-
-<nav>
-    <ul>
-        <li><a href="./index.html">Sobre mim</a></li>
-        <li><a href="./project.html">Projetos</a></li>
-        <li><a href="./contact.html">Contatos</a></li>
-        <li><a href="./areas.html">Áreas do Conhecimento</a></li>
-        <li><a href="./perfil.html">Meu Perfil</a></li>
-    </ul>
-</nav>
-    </header>
-
-    <main>
-        <h1>Áreas do Conhecimento</h1>
-        <p>Aqui você encontrará materiais e projetos organizados por área de conhecimento.</p>
-
-        <hr>
-
-        <div class="areas-container">
-            <div class="area-card">
-                <h3>Linguagens e suas Tecnologias</h3>
-                <p>Projetos que exploram comunicação, literatura, artes e o desenvolvimento de habilidades de escrita e interpretação.</p>
-                <div class="eixos">
-                    <a href="linguagens-galeria.html">Eixo 1</a>
-                    <a href="linguagens-galeria-eixo2.html">Eixo 2</a>
-                    <a href="linguagens-galeria-eixo3.html">Eixo 3</a>
-                    <a href="linguagens-galeria-eixo4.html">Eixo 4</a>
-                </div>
-            </div>
-
-            <div class="area-card">
-                <h3>Ciências Humanas e suas Tecnologias</h3>
-                <p>Projetos e estudos relacionados a sociologia, história, filosofia e como a tecnologia impacta a sociedade.</p>
-                <div class="eixos">
-                    <a href="humanas-galeria.html">Eixo 1</a>
-                    <a href="humanas-galeria-eixo2.html">Eixo 2</a>
-                    <a href="humanas-galeria-eixo3.html">Eixo 3</a>
-                    <a href="humanas-galeria-eixo4.html">Eixo 4</a>
-                </div>
-            </div>
-
-            <div class="area-card">
-                <h3>Ciências da Natureza e suas Tecnologias</h3>
-                <p>Projetos e estudos sobre biologia, física, química e o impacto ambiental da tecnologia.</p>
-                <div class="eixos">
-                    <a href="natureza-galeria.html">Eixo 1</a>
-                    <a href="natureza-galeria-eixo2.html">Eixo 2</a>
-                    <a href="natureza-galeria-eixo3.html">Eixo 3</a>
-                    <a href="natureza-galeria-eixo4.html">Eixo 4</a>
-                </div>
-            </div>
-
-            <div class="area-card">
-                <h3>Matemática e suas Tecnologias</h3>
-                <p>Análises, planilhas, e projetos que envolvem lógica, gestão financeira e raciocínio quantitativo.</p>
-                <div class="eixos">
-                    <a href="matematica-galeria.html">Eixo 1</a>
-                    <a href="matematica-galeria-eixo2.html">Eixo 2</a>
-                    <a href="matematica-galeria-eixo3.html">Eixo 3</a>
-                    <a href="matematica-galeria-eixo4.html">Eixo 4</a>
-                </div>
-            </div>
-
-            <div class="area-card">
-                <h3>Senai e suas Tecnologias</h3>
-                <p>Projetos e atividades práticas voltadas para a formação profissional e indústria.</p>
-                <div class="eixos">
-                    <a href="senai-galeria.html">Eixo 1</a>
-                    <a href="senai-galeria-eixo2.html">Eixo 2</a>
-                    <a href="senai-galeria-eixo3.html">Eixo 3</a>
-                    <a href="senai-galeria-eixo4.html">Eixo 4</a>
-                </div>
-            </div>
-
-            <!-- ATIVIDADES ESCOLHIDAS -->
-            <div class="area-card">
-                <h3>⭐ Atividades Escolhidas</h3>
-                <p>Conheça as atividades favoritas que selecionei ao longo dos quatro eixos do meu portfólio.</p>
-                <div class="eixos">
-                    <a href="atividades-escolhidas.html">Ver atividades escolhidas</a>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <footer>
-        <div class="copyright">
-            <p>&copy; <span id="ano-atual"></span> Dan L. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-
-    <!-- Supabase SDK e Scripts Unificados -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="./js/supabase.js"></script>
-    <script src="./js/script.js"></script>
+<body class="ghost-carro">
+<header class="site-header"><nav class="nav" aria-label="Principal"><a class="brand" href="index.html" aria-label="Daniel Leal — início"><span class="m-stripe" aria-hidden="true"><i></i><i></i><i></i></span>DL</a><ul class="nav-links"><li><a href="index.html">Sobre mim</a></li><li><a href="project.html">Projetos</a></li><li><a href="contact.html">Contatos</a></li><li><a href="areas.html" aria-current="page">Áreas</a></li><li><a href="curriculo.html">Currículo</a></li><li><a href="encerramento.html">Encerramento</a></li><li><a href="perfil.html">Meu Perfil</a></li></ul><button class="logout-btn" type="button" onclick="logout()">Sair</button><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span></button></nav></header>
+<main><div class="page-title"><h1>Áreas do Conhecimento</h1><p>Materiais e projetos organizados por área de conhecimento.</p></div><div class="areas-container"><div class="area-card">
+<h3>Linguagens e suas Tecnologias</h3>
+<p>Projetos que exploram comunicação, literatura, artes e o desenvolvimento de habilidades de escrita e interpretação.</p>
+<div class="eixos">
+<a href="linguagens-galeria.html">Eixo 1</a>
+<a href="linguagens-galeria-eixo2.html">Eixo 2</a>
+<a href="linguagens-galeria-eixo3.html">Eixo 3</a>
+<a href="linguagens-galeria-eixo4.html">Eixo 4</a>
+</div>
+</div><div class="area-card">
+<h3>Ciências Humanas e suas Tecnologias</h3>
+<p>Projetos e estudos relacionados a sociologia, história, filosofia e como a tecnologia impacta a sociedade.</p>
+<div class="eixos">
+<a href="humanas-galeria.html">Eixo 1</a>
+<a href="humanas-galeria-eixo2.html">Eixo 2</a>
+<a href="humanas-galeria-eixo3.html">Eixo 3</a>
+<a href="humanas-galeria-eixo4.html">Eixo 4</a>
+</div>
+</div><div class="area-card">
+<h3>Ciências da Natureza e suas Tecnologias</h3>
+<p>Projetos e estudos sobre biologia, física, química e o impacto ambiental da tecnologia.</p>
+<div class="eixos">
+<a href="natureza-galeria.html">Eixo 1</a>
+<a href="natureza-galeria-eixo2.html">Eixo 2</a>
+<a href="natureza-galeria-eixo3.html">Eixo 3</a>
+<a href="natureza-galeria-eixo4.html">Eixo 4</a>
+</div>
+</div><div class="area-card">
+<h3>Matemática e suas Tecnologias</h3>
+<p>Análises, planilhas, e projetos que envolvem lógica, gestão financeira e raciocínio quantitativo.</p>
+<div class="eixos">
+<a href="matematica-galeria.html">Eixo 1</a>
+<a href="matematica-galeria-eixo2.html">Eixo 2</a>
+<a href="matematica-galeria-eixo3.html">Eixo 3</a>
+<a href="matematica-galeria-eixo4.html">Eixo 4</a>
+</div>
+</div><div class="area-card">
+<h3>Senai e suas Tecnologias</h3>
+<p>Projetos e atividades práticas voltadas para a formação profissional e indústria.</p>
+<div class="eixos">
+<a href="senai-galeria.html">Eixo 1</a>
+<a href="senai-galeria-eixo2.html">Eixo 2</a>
+<a href="senai-galeria-eixo3.html">Eixo 3</a>
+<a href="senai-galeria-eixo4.html">Eixo 4</a>
+</div>
+</div><div class="area-card">
+<h3><span class="ico-flag" aria-hidden="true"></span>Atividades Escolhidas</h3>
+<p>Conheça as atividades favoritas que selecionei ao longo dos quatro eixos do meu portfólio.</p>
+<div class="eixos">
+<a href="atividades-escolhidas.html">Ver atividades escolhidas</a>
+</div>
+</div></div></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Youtube</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></div><div class="copyright"><p>Orientadores: Cleiton Jérico, Regiane Leal · &copy; <span id="ano-atual"></span> Dan L. Todos os direitos reservados.</p></div></div></footer>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="./js/supabase.js"></script>
+<script defer src="./js/script.js"></script>
+<script defer src="./js/site.js"></script>
 </body>
 </html>

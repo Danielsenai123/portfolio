@@ -1,101 +1,32 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Perfil - Daniel</title>
-
-    <!-- Importa o CSS principal padronizado -->
-    <link rel="stylesheet" href="./css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<title>Meu Perfil - Daniel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="./css/style.css">
 </head>
-
-<body>
-
-    <header>
-        <button class="logout-btn" onclick="logout()">Sair</button>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Sobre mim</a></li>
-                <li><a href="project.html">Projetos</a></li>
-                <li><a href="contact.html">Contatos</a></li>
-                <li><a href="areas.html">Áreas do Conhecimento</a></li>
-                <li><a href="perfil.html">Meu Perfil</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <h1>Meu Perfil</h1>
-        <p class="center" style="color: #9ca3af; margin-bottom: 20px;">
-            Gerencie suas informações de conta e acesso ao sistema.
-        </p>
-
-        <hr style="border: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); margin-bottom: 30px;">
-
-        <div class="contato-item" style="max-width: 520px; margin: 0 auto; text-align: center; border-color: rgba(96, 165, 250, 0.2);">
-            
-            <div style="font-size: 3.5rem; margin-bottom: 10px; filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.4));">👤</div>
-            <h2 id="usuario-logado" style="font-size: 1.1rem; background: linear-gradient(135deg, #60a5fa 0%, #a855f7 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 25px; word-break: break-all; font-weight: 600;">
-                Carregando informações...
-            </h2>
-
-            <div style="display: flex; flex-direction: column; gap: 12px; text-align: left; margin-bottom: 25px;">
-                
-                <div style="background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); padding: 12px 18px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center;">
-                    <span style="color: #9ca3af; font-size: 0.9rem;">Nome</span>
-                    <strong id="nome-usuario" style="color: #f3f4f6; font-size: 0.95rem;">Daniel Leal</strong>
-                </div>
-
-                <div style="background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); padding: 12px 18px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center;">
-                    <span style="color: #9ca3af; font-size: 0.9rem;">E-mail</span>
-                    <strong id="email-usuario" style="color: #60a5fa; font-size: 0.95rem;">danielleal3451@gmail.com</strong>
-                </div>
-
-                <div style="background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); padding: 12px 18px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center;">
-                    <span style="color: #9ca3af; font-size: 0.9rem;">Tipo de usuário</span>
-                    <strong id="tipo-usuario" style="color: #a855f7; font-size: 0.95rem;">Administrador</strong>
-                </div>
-
-                <div style="background: rgba(13, 17, 23, 0.8); border: 1px solid rgba(255, 255, 255, 0.1); padding: 12px 18px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center;">
-                    <span style="color: #9ca3af; font-size: 0.9rem;">Data de criação</span>
-                    <strong id="data-criacao" style="color: #9ca3af; font-size: 0.95rem;">Ativa</strong>
-                </div>
-
-            </div>
-
-            <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px;">
-                <button onclick="alert('Funcionalidade de edição em desenvolvimento.')" style="padding: 12px; background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); color: #ffffff; border: none; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);">
-                    Editar perfil
-                </button>
-
-                <button onclick="alert('Solicitação de alteração de senha enviada por e-mail.')" style="padding: 12px; background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); color: #ffffff; border: none; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);">
-                    Alterar senha
-                </button>
-
-                <button onclick="logout()" style="padding: 12px; background: rgba(239, 68, 68, 0.2); border: 1px solid rgba(239, 68, 68, 0.4); color: #fca5a5; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
-                    Sair da conta
-                </button>
-            </div>
-
-            <a href="./index.html" style="color: #60a5fa; font-size: 0.9rem; text-decoration: none; font-weight: 500;">
-                ← Voltar para o portfólio
-            </a>
-
-        </div>
-    </main>
-
-    <footer>
-        <div class="copyright">
-            <p>&copy; <span id="ano-atual"></span> Dan L. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-
-    <!-- Supabase SDK e Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="./js/supabase.js"></script>
-    <script src="./js/script.js"></script>
+<body class="ghost-moto">
+<header class="site-header"><nav class="nav" aria-label="Principal"><a class="brand" href="index.html" aria-label="Daniel Leal — início"><span class="m-stripe" aria-hidden="true"><i></i><i></i><i></i></span>DL</a><ul class="nav-links"><li><a href="index.html">Sobre mim</a></li><li><a href="project.html">Projetos</a></li><li><a href="contact.html">Contatos</a></li><li><a href="areas.html">Áreas</a></li><li><a href="curriculo.html">Currículo</a></li><li><a href="encerramento.html">Encerramento</a></li><li><a href="perfil.html" aria-current="page">Meu Perfil</a></li></ul><button class="logout-btn" type="button" onclick="logout()">Sair</button><button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span></button></nav></header>
+<main><div class="page-title"><h1>Meu Perfil</h1><p>Gerencie suas informações de conta e acesso ao sistema.</p></div>
+<div class="perfil-card"><div class="avatar" aria-hidden="true">D</div>
+<p id="usuario-logado">Carregando informações...</p>
+<div class="dados">
+<div><span>Nome</span><strong id="nome-usuario">Daniel Leal</strong></div>
+<div><span>E-mail</span><strong id="email-usuario">danielleal3451@gmail.com</strong></div>
+<div><span>Tipo de usuário</span><strong id="tipo-usuario">Administrador</strong></div>
+<div><span>Status</span><strong id="data-criacao">Ativa</strong></div></div>
+<button class="btn" type="button" onclick="alert('Funcionalidade de edição em desenvolvimento.')">Editar perfil</button>
+<button class="btn ghost" type="button" onclick="alert('Solicitação de alteração de senha enviada por e-mail.')">Alterar senha</button>
+<button class="btn perigo" type="button" onclick="logout()">Sair da conta</button>
+<a class="voltar" href="index.html">← Voltar para o portfólio</a></div></main>
+<footer class="site-footer"><div class="wrap"><div class="footer-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Youtube</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></div><div class="copyright"><p>Orientadores: Cleiton Jérico, Regiane Leal · &copy; <span id="ano-atual"></span> Dan L. Todos os direitos reservados.</p></div></div></footer>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script defer src="./js/supabase.js"></script>
+<script defer src="./js/script.js"></script>
+<script defer src="./js/site.js"></script>
 </body>
-
 </html>
