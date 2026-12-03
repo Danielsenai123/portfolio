@@ -1,3 +1,4 @@
+
 name: Deploy to GitHub Pages
 
 on:
@@ -25,10 +26,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload public
+      - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './public'
+          path: '.'
 
       - name: Deploy to GitHub Pages
         id: deployment
